@@ -1,0 +1,22 @@
+body{
+    /* background-image: url(/images/workplace.jpg); */
+    background-color: burlywood
+    /* background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; */
+}
+
+p.para{
+    font-size: 20px;
+
+}
+
+.flexcontainer{
+    background-color: grey;
+    display: flex;
+
+}
+
+.flexcontainer>div{
+    background-color: aqua;
+}

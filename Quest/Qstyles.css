@@ -1,0 +1,82 @@
+body{
+    background-color: aquamarine;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+div.div1{
+    margin: 30px;
+    background-color: rgba(255, 255, 255, 0.479);
+    border: 10px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+div.mycontainer{
+    width: 100%;
+    display: flex;
+}
+
+div.div2{
+    width: 50%;
+    float: left;
+}
+
+
+input[type=text]{
+     border-radius: 5px;
+    /* block-size: 30px; */
+    width: 99%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    cursor: text;
+}
+
+div.myquery{
+    width: 100%;
+    display: flex;
+}
+
+div.div3{
+    width: 50%;
+    float: left;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 12px 20px;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+input[type=radio]{
+    cursor: pointer;
+}
+
+#msg{
+    height: 100px;   
+}
+
+input[type=checkbox]{
+    cursor: pointer;
+}
+
+input[type=submit]{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 4px;
+    background-color: rgba(32, 80, 77, 0.991);
+    color: white;
+    cursor: pointer;
+}
+
+label[type=radio][type=checkbox]{
+    cursor: pointer;
+}
+

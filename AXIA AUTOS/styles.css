@@ -1,0 +1,12 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.c-item {
+  height: 880px;
+}
+
+.c-img {
+height: 100%;
+filter: brightness(0.6);
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="Qstyles.css">
+</head>
+<body>
+    <div class="div1">
+        <form action="access.php" class="form1" autocomplete="on" name="Contact Form">
+            <h1>Contact Us</h1><br><br>
+            <div class="mycontainer">
+                <div class="div2">
+                    <label for="fname">First Name</label><br>
+                    <input type="text" id="fname">
+                </div>
+                <div class="div2">
+                    <label for="lname">Last Name</label><br>
+                    <input type="text" id="lname">
+                </div>
+            </div><br>
+            <div>
+                <label for="mailadd">E-mail address</label><br>
+                <input type="text" id="mailadd">
+            </div><br>
+            <label for="qtype">Query Type</label><br><br>
+            <div class="myquery">
+                <div class="div3">
+                    <input type="radio" id="Gen Enquiry" name="Query Type" value="General Enquiry">
+                    <label for="Gen Enquiry">General Enquiry</label>
+                </div>
+                <div class="div3">
+                    <input type="radio" id="Support Request" name="Query Type" value="Suppport Request">
+                    <label for="Support Request">Support Request</label>
+                </div>
+            </div><br>
+            <div>
+                <label for="msg">Message</label>
+                <input type="text" id="msg">
+            </div><br>
+            <div>
+                <input type="checkbox" id="content">
+                <label for="consent">I consent to being contacted by the team</label>
+            </div><br>
+            <div>
+                <input type="submit">
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>

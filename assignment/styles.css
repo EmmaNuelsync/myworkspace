@@ -1,0 +1,56 @@
+body{
+    background-color: white;
+}
+*{
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 10px;
+}
+
+a.sa{
+    background-color: rgb(107, 230, 105);
+    font-size: 30px;
+    padding: 10px;
+}
+/* h1{
+    background-image: url(/Assignment/images/Scenery\ 1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    text-align: center;
+    padding: 30px;
+} */
+
+div.mycontainer{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 300px;
+    padding: 20px;
+}
+#navi{
+    /* background-color: bisque; */
+    display: flex;
+}
+a.wa{
+    padding: 8px;
+}
+
+p.p1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#divi{
+    background-color: rgb(32, 14, 1);
+    color: white;
+    padding: 30px;
+}
+
+a:hover{
+    color: yellow;
+}
